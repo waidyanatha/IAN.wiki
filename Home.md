@@ -1,6 +1,6 @@
 # Interplanetary Alert Network (IAN)
 
-Thinking aggregation without authentication beyond national alerting authorities and welcoming the IOTs.
+Thinking **aggregation without authentication** beyond national alerting authorities to welcome the [Chains of IOTs](https://www.chainofthings.com/).
 
 ## Blueprint
 * Started with [Hyperledger](https://www.hyperledger.org/projects/fabric) (Blockchain)
@@ -8,5 +8,5 @@ Thinking aggregation without authentication beyond national alerting authorities
    * Alert classification
       * [Tensorflow Hub](https://www.tensorflow.org/hub/)
          * [Universal Sentence Encoder](https://tfhub.dev/google/universal-sentence-encoder/2)
-         * [Semantic Textual Similarity](https://colab.research.google.com/github/tensorflow/hub/blob/master/examples/colab/semantic_similarity_with_tf_hub_universal_encoder.ipynb)
+         * [Semantic Textual Similarity](https://ai.googleblog.com/2018/05/advances-in-semantic-textual-similarity.html)
 
