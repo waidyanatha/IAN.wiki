@@ -4,7 +4,7 @@ Thinking **aggregation without authentication** beyond national alerting authori
 
 ## Blueprint
 * Started with [Hyperledger](https://www.hyperledger.org/projects/fabric) (Blockchain)
-   * Kafka distributed storage
+   * [Kafka](https://hackernoon.com/thorough-introduction-to-apache-kafka-6fbf2989bbc1) distributed storage
    * 
 * Next the [Interplanetary File System](https://ipfs.io/)
    * Alert classification
