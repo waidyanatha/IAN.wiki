@@ -2,10 +2,10 @@
 
 Thinking **aggregation without authentication** beyond national alerting authorities to welcome the [Chains of IOTs](https://www.chainofthings.com/).
 
-[Presentation](https://drive.google.com/open?id=1BpnCfuVERM7jdGH3I9OnIa9muMpaCcRs) - AlertHub side event of the CAP Implementation Workshop.
+[Our Presentation](https://drive.google.com/open?id=1BpnCfuVERM7jdGH3I9OnIa9muMpaCcRs) - AlertHub side event of the [https://www.preparecenter.org/resources/cap-workshop-2018](2018 CAP implementation workshop).
 
 ## Install
-* Version 1.7 or above is required for tfhub to work. Follow the [TF common issues](https://www.tensorflow.org/hub/common_issues) to upgrade to newest. 
+* Version 1.7 or above is required for tfhub to work. Follow the [TF common issues](https://www.tensorflow.org/hub/common_issues) to upgrade to newest.
 
 ## Resources
 * Started with [Hyperledger](https://www.hyperledger.org/projects/fabric) (Blockchain)
@@ -16,4 +16,9 @@ Thinking **aggregation without authentication** beyond national alerting authori
       * [Tensorflow Hub](https://www.tensorflow.org/hub/) to cluster alerts of similar relevance temporally and spatially
          * [Universal Sentence Encoder](https://tfhub.dev/google/universal-sentence-encoder/2)
          * [Semantic Textual Similarity](https://ai.googleblog.com/2018/05/advances-in-semantic-textual-similarity.html)
-
+* [CoLab test environment](https://colab.research.google.com/drive/1mrSX5Q6bqaO2BoHyRQdFrYsa4LVa21Cg#scrollTo=Q8F4LNGFqOiq) and instructions to work the data through the algorithms manually
+   * Upload the data
+   * Run the sentence encoder
+   * Plot the 3D Scatter of the encoding
+   * Plot the semantic textual similarity
+   * Download all outputs; i.e. data and plots
