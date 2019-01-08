@@ -7,7 +7,7 @@ Thinking **aggregation without authentication** beyond national alerting authori
 ## Install
 * Version 1.7 or above is required for tfhub to work. Follow the [TF common issues](https://www.tensorflow.org/hub/common_issues) to upgrade to newest.
 * [Code is in Git](https://github.com/waidyanatha/IAN/) to use on the Cloud or Local instance.
-* [The ipynb](https://goo.gl/8FN39u)  - python notebook version can be used with CoLab
+* [The ipynb](https://github.com/waidyanatha/IAN/blob/master/grab_text_classifier.ipynb)  - python notebook version can be used with CoLab
 
 ## Resources
 * Started with [Hyperledger](https://www.hyperledger.org/projects/fabric) (Blockchain)
