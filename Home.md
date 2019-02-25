@@ -2,7 +2,7 @@
 
 Thinking **aggregation without authentication** beyond national alerting authorities to welcome the [Chains of IOTs](https://www.chainofthings.com/).
 
-[Our Presentation](https://drive.google.com/open?id=1BpnCfuVERM7jdGH3I9OnIa9muMpaCcRs) - AlertHub side event of the [https://www.preparecenter.org/resources/cap-workshop-2018](2018 CAP implementation workshop).
+[Our Presentation](https://drive.google.com/open?id=1BpnCfuVERM7jdGH3I9OnIa9muMpaCcRs) - AlertHub side event of the [2018 CAP implementation workshop](https://www.preparecenter.org/resources/cap-workshop-2018).
 
 ## Install
 * Version 1.7 or above is required for tfhub to work. Follow the [TF common issues](https://www.tensorflow.org/hub/common_issues) to upgrade to newest.
