@@ -24,3 +24,6 @@ Thinking **aggregation without authentication** beyond national alerting authori
    * Plot the 3D Scatter of the encoding
    * Plot the semantic textual similarity
    * Download all outputs; i.e. data and plots
+
+Articles
+* [ML NLP 5 essential steps](https://medium.com/@mateusz.jurewicz/machine-learning-natural-language-preprocessing-with-python-5922d79d9ee2) 
