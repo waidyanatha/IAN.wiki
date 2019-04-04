@@ -26,4 +26,4 @@ Thinking **aggregation without authentication** beyond national alerting authori
    * Download all outputs; i.e. data and plots
 
 Articles
-* [ML NLP 5 essential steps](https://medium.com/@mateusz.jurewicz/machine-learning-natural-language-preprocessing-with-python-5922d79d9ee2) 
+* [ML NLP 5 essential steps](https://medium.com/@mateusz.jurewicz/machine-learning-natural-language-preprocessing-with-python-5922d79d9ee2) - with techniques lowercase, Canonicalize, NKFC normalization, Normalize Unicode, Distrust tokenizers, Customize Tokenization, Remove Stop Words, Enrich with Synonyms, Stemming, Unify Measurements, Handle Quantities, Talk to People (different cultural or language context)
